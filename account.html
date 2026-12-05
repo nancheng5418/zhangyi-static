@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>个人中心 | 张译 · 译家人</title>
+<meta name="description" content="演员张译的非官方影迷整理页面：演员档案、作品年表、荣誉与译家人社区。">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar">
+<div class="topbar-inner">
+    <a class="brand" href="index.html">
+        <span class="brand-cn">张译</span>
+        <span class="brand-dot"></span>
+        <span class="brand-en">ZHANG YI</span>
+    </a>
+
+    <nav class="nav">
+                    <a href="index.html">首页</a>
+                    <a href="profile.html" class="">演员档案</a>
+                    <a href="works.html" class="">作品年表</a>
+                    <a href="honors.html" class="">荣誉</a>
+                    <a href="community.html" class="">译家人社区</a>
+            </nav>
+
+    <div class="account">
+                    <a class="btn-ghost" href="login.html">登录 / 注册</a>
+            </div>
+</div>
+</header>
+<main>
+
+<div class="account-page wrap" data-page="account">
+    <div class="sec-head">
+        <span class="sec-num">05</span>
+        <h2 class="sec-title">个人中心</h2>
+        <span class="sec-en">My Account</span>
+        <span class="sec-line"></span>
+    </div>
+
+    <div class="account-grid">
+        <section class="card account-card">
+            <div class="card-head">
+                <span class="card-title">昵称与头像</span>
+                <span class="card-hint">LOCAL PROFILE</span>
+            </div>
+
+            <form class="account-form" id="accountForm">
+                <div class="account-avatar-row">
+                    <div class="avatar-preview" id="avatarPreview"><span>译</span></div>
+                    <div class="account-avatar-side">
+                        <label class="upload-btn" for="avatarInput">选择新头像</label>
+                        <input id="avatarInput" class="upload-input" type="file" accept="image/jpeg,image/png,image/gif,image/webp">
+                        <p class="upload-hint">JPG / PNG / GIF / WebP，建议正方形，4MB 以内。</p>
+                        <label class="remove-avatar"><input type="checkbox" id="removeAvatar"> 恢复默认文字头像</label>
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label for="accountName">昵称</label>
+                    <input id="accountName" type="text" maxlength="16" autocomplete="nickname" required>
+                    <div class="counter"><span>2–16 位，可用中文、字母、数字、下划线</span><span>只影响本机显示</span></div>
+                </div>
+
+                <div class="field">
+                    <label for="accountEmail">邮箱</label>
+                    <input id="accountEmail" type="email" disabled>
+                    <div class="counter"><span>静态演示版未做邮箱校验</span></div>
+                </div>
+
+                <button class="btn-solid" type="submit">保存资料</button>
+                <p class="form-msg" id="accountMsg"></p>
+            </form>
+        </section>
+
+        <aside class="account-side">
+            <section class="card">
+                <div class="card-head">
+                    <span class="card-title">我的社区</span>
+                    <span class="card-hint" id="accountSince">LOCAL</span>
+                </div>
+                <div class="account-stats">
+                    <div><strong id="statPosts">0</strong><span>帖子</span></div>
+                    <div><strong id="statComments">0</strong><span>回应</span></div>
+                    <div><strong id="statLikes">0</strong><span>点赞</span></div>
+                </div>
+                <div class="cta-row" style="margin-top:14px;">
+                    <a class="btn-line btn-sm" href="community.html">看我的帖子</a>
+                    <a class="btn-line btn-sm" href="community.html">去社区</a>
+                </div>
+            </section>
+
+            <section class="card">
+                <div class="card-head">
+                    <span class="card-title">本机数据</span>
+                    <span class="card-hint">DEMO</span>
+                </div>
+                <p class="form-tip">静态版没有后台和数据库：昵称、头像、帖子、点赞、投票都存在这个浏览器的 localStorage 里，换设备或清缓存就没了。</p>
+                <button class="btn-line btn-sm" id="clearLocal" type="button" style="margin-top:10px;">清空本机数据</button>
+            </section>
+        </aside>
+    </div>
+</div>
+
+</main>
+<footer>
+    <div class="wrap foot">
+        <div class="foot-brand">
+            <span class="f1">译家人</span>
+            <span class="f2">A FAN-MADE TRIBUTE SITE · 2026</span>
+        </div>
+        <p class="foot-note">
+            本页为非官方影迷整理页面，人物经历、作品与奖项信息整理自公开报道及百科资料（截至 2026 年 11 月），仅供交流参考；图片版权归原权利人所有。社区内容由注册用户发布，不代表本站立场。
+        </p>
+    </div>
+</footer>
+<script src="assets/app-static.js" defer></script>
+</body>
+</html>

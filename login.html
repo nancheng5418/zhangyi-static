@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>登录 / 注册 | 张译 · 译家人</title>
+<meta name="description" content="演员张译的非官方影迷整理页面：演员档案、作品年表、荣誉与译家人社区。">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar">
+<div class="topbar-inner">
+    <a class="brand" href="index.html">
+        <span class="brand-cn">张译</span>
+        <span class="brand-dot"></span>
+        <span class="brand-en">ZHANG YI</span>
+    </a>
+
+    <nav class="nav">
+                    <a href="index.html">首页</a>
+                    <a href="profile.html" class="">演员档案</a>
+                    <a href="works.html" class="">作品年表</a>
+                    <a href="honors.html" class="">荣誉</a>
+                    <a href="community.html" class="">译家人社区</a>
+            </nav>
+
+    <div class="account">
+                    <a class="btn-ghost" href="login.html">登录 / 注册</a>
+            </div>
+</div>
+</header>
+<main>
+
+<div class="auth wrap" data-page="login">
+    <figure class="auth-side">
+        <img src="assets/img/dark.jpg" alt="张译 写真">
+        <figcaption>
+            <span class="auth-quote">“这个世界上每一个有血有肉的小人物，都有可能是这个时代的大英雄。”</span>
+            <span class="auth-from">—— 张译，2012 年访谈</span>
+        </figcaption>
+    </figure>
+
+    <div class="auth-panel">
+        <span class="auth-en">MEMBER AREA</span>
+        <h1 class="auth-title">登录 / 注册</h1>
+        <p class="auth-sub">这是 GitHub Pages 静态演示版：没有服务器，账号只保存在你这台设备的浏览器里，用来体验社区发帖与个人中心。<br>正式版（PHP + MySQL）里才是真实的邮箱验证码登录。</p>
+
+        <form class="auth-flow" id="demoLogin" novalidate>
+            <div class="field">
+                <label for="demoEmail">邮箱</label>
+                <input id="demoEmail" type="email" inputmode="email" placeholder="演示用，随便填一个邮箱" autocomplete="email" required>
+            </div>
+            <div class="field">
+                <label for="demoCode">邮箱验证码（演示）</label>
+                <div class="captcha-row" style="grid-template-columns:minmax(0,1fr) auto;">
+                    <input id="demoCode" type="text" inputmode="numeric" maxlength="6" placeholder="点右边按钮拿 6 位数字" autocomplete="off">
+                    <button class="btn-line" id="demoSend" type="button" style="padding:0 14px;">发送验证码</button>
+                </div>
+                <p class="form-tip" id="demoHint" hidden></p>
+            </div>
+            <div class="field">
+                <label for="demoName">昵称</label>
+                <input id="demoName" type="text" maxlength="16" placeholder="2–16 位，社区里显示这个名字" autocomplete="nickname" required>
+            </div>
+            <button class="btn-solid btn-block" type="submit">进入社区</button>
+            <p class="form-msg" id="demoMsg"></p>
+        </form>
+
+        <div class="auth-alt">
+            <span>只想看看？</span>
+            <a class="link-btn" href="community.html">直接逛社区 →</a>
+        </div>
+    </div>
+</div>
+
+</main>
+<footer>
+    <div class="wrap foot">
+        <div class="foot-brand">
+            <span class="f1">译家人</span>
+            <span class="f2">A FAN-MADE TRIBUTE SITE · 2026</span>
+        </div>
+        <p class="foot-note">
+            本页为非官方影迷整理页面，人物经历、作品与奖项信息整理自公开报道及百科资料（截至 2026 年 11 月），仅供交流参考；图片版权归原权利人所有。社区内容由注册用户发布，不代表本站立场。
+        </p>
+    </div>
+</footer>
+<script src="assets/app-static.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>译家人社区 | 张译 · 译家人</title>
+<meta name="description" content="演员张译的非官方影迷整理页面：演员档案、作品年表、荣誉与译家人社区。">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="topbar">
+<div class="topbar-inner">
+    <a class="brand" href="index.html">
+        <span class="brand-cn">张译</span>
+        <span class="brand-dot"></span>
+        <span class="brand-en">ZHANG YI</span>
+    </a>
+
+    <nav class="nav">
+                    <a href="index.html" class="">首页</a>
+                    <a href="profile.html" class="">演员档案</a>
+                    <a href="works.html" class="">作品年表</a>
+                    <a href="honors.html" class="">荣誉</a>
+                    <a href="community.html" class="active">译家人社区</a>
+            </nav>
+
+    <div class="account">
+                    <a class="btn-ghost" href="login.html">登录 / 注册</a>
+            </div>
+</div>
+</header>
+
+<main>
+
+<div class="community wrap" data-page="community">
+    <div class="sec-head">
+        <span class="sec-num">04</span>
+        <h2 class="sec-title">译家人社区</h2>
+        <span class="sec-en">Fan Community</span>
+        <span class="sec-line"></span>
+    </div>
+
+    <p class="cm-intro">
+        写下观后感、一句台词，或者只是打个卡。<strong>这是静态演示版</strong>：发帖、回应、点赞都只存在你这台设备的浏览器里，不会上传到任何服务器；正式版才有真实的审核与共享社区。
+    </p>
+
+    <div class="cm-grid">
+        <aside class="cm-side">
+                <div class="card" id="composer">
+                    <div class="card-head">
+                        <span class="card-title">发一条</span>
+                        <span class="card-hint" id="composerWho">DEMO</span>
+                    </div>
+                    <div class="field">
+                        <label>话题</label>
+                        <div class="topics" id="topicPicker">
+                            <button type="button" class="topic-btn on" data-topic="#观后感">#观后感</button>
+                            <button type="button" class="topic-btn" data-topic="#演技讨论">#演技讨论</button>
+                            <button type="button" class="topic-btn" data-topic="#角色打卡">#角色打卡</button>
+                            <button type="button" class="topic-btn" data-topic="#台词收藏">#台词收藏</button>
+                            <button type="button" class="topic-btn" data-topic="#资料整理">#资料整理</button>
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label for="postInput">内容</label>
+                        <textarea id="postInput" maxlength="400" placeholder="今天想聊哪一场戏？"></textarea>
+                        <div class="counter"><span id="charCount">0 / 400</span><span id="composerMode">本地演示</span></div>
+                    </div>
+                    <button class="publish" id="publishBtn" type="button">发布到社区</button>
+                    <p class="form-tip" id="composerTip">静态演示版：帖子只保存在你这台设备的浏览器里。</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-head">
+                        <span class="card-title">最想重温</span>
+                        <span class="card-hint" id="pollTotal">0 票</span>
+                    </div>
+                    <div id="pollBox" class="poll-box"></div>
+                    <p class="form-tip" id="pollTip">静态演示版：投票记在本机浏览器，可重复点选取消。</p>
+                </div>
+            </aside>
+
+        <div class="cm-main">
+            <div class="feed-bar">
+                <div class="feed-filters" id="feedFilters">
+                    <button class="f-filt on" data-f="all">全部</button>
+                                            <button class="f-filt" data-f="#观后感">观后感</button>
+                                            <button class="f-filt" data-f="#演技讨论">演技讨论</button>
+                                            <button class="f-filt" data-f="#角色打卡">角色打卡</button>
+                                            <button class="f-filt" data-f="#台词收藏">台词收藏</button>
+                                            <button class="f-filt" data-f="#资料整理">资料整理</button>
+                                                        </div>
+                <div class="feed-right">
+                    <button class="f-filt" id="sortBtn" type="button" data-sort="new">最新优先</button>
+                    <span class="feed-stat" id="feedStat">载入中…</span>
+                </div>
+            </div>
+
+            <div class="feed" id="feed"></div>
+
+            <noscript>
+                <p class="cm-note">当前浏览器关闭了 JavaScript，社区内容与操作无法加载。请开启 JavaScript 后刷新。</p>
+            </noscript>
+
+            <p class="cm-note">社区公约：只聊作品与角色，不揣测私生活，不拉踩同行，不传播未经证实的消息。不同意见可以争论，但请对人不带恶意。违规内容可联系站长删除。</p>
+        </div>
+    </div>
+</div>
+
+</main>
+
+<footer>
+    <div class="wrap foot">
+        <div class="foot-brand">
+            <span class="f1">译家人</span>
+            <span class="f2">A FAN-MADE TRIBUTE SITE · 2026</span>
+        </div>
+        <p class="foot-note">
+            本页为非官方影迷整理页面，人物经历、作品与奖项信息整理自公开报道及百科资料（截至 2026 年 11 月），仅供交流参考；图片版权归原权利人所有。社区内容由注册用户发布，不代表本站立场。
+        </p>
+    </div>
+</footer>
+
+
+<script src="assets/app-static.js" defer></script>
+</body>
+</html>
